@@ -1,0 +1,42 @@
+*{
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+body.dark {
+    background-color: #333;
+    color: #eee;
+}
+
+main {
+    width: 900px;
+    padding: 100px;
+    display: grid;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    line-height: 1.5;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    width: 150px;
+
+    position: fixed; /* Mantém o botão no mesmo lugar mesmo ao rolar a página */
+    top: 0;          /* Cola no topo da tela */
+    right: 0;         /* Cola no canto esquerdo (use right: 0 para o lado direito) */
+    z-index: 1000;   /* Garante que o botão fique na frente de outros elementos */
+    margin: 30px;    /* Adiciona um pequeno espaçamento das bordas */
+}
